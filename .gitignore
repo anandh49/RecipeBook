@@ -1,1 +1,4 @@
 recipebook.db
+myenv
+__pycache__
+requirements.txt
